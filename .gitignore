@@ -1,0 +1,18 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Служебные файлы Jupyter
+.ipynb_checkpoints/
+
+# Настройки редакторов
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
